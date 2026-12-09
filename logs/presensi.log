@@ -1,0 +1,207 @@
+2026-12-09 14:29:22,247 [INFO] Sesi login masih aktif.
+2026-12-09 14:29:22,313 [INFO] Screenshot disimpan: test_login_ok_20261209_142922.png
+2026-12-09 14:29:56,832 [INFO] Melakukan login ke https://spada.upnyk.ac.id ...
+2026-12-09 14:30:00,438 [INFO] Login berhasil.
+2026-12-09 14:30:01,798 [INFO] Screenshot disimpan: test_login_ok_20261209_143000.png
+2026-12-09 14:30:41,741 [INFO] Sesi login masih aktif.
+2026-12-09 14:30:41,760 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 14:30:44,660 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 14:31:23,235 [INFO] Terjadwal: Tuesday   10:30-12:30 | Praktikum Pemrograman Aplikasi Mobile (124210421)
+2026-12-09 14:31:23,235 [INFO] Terjadwal: Tuesday   12:30-15:00 | Internet Untuk Segala (IoT) (124210643)
+2026-12-09 14:31:23,236 [INFO] Terjadwal: Tuesday   15:00-17:30 | Analisis Perilaku Konsumen (124210603)
+2026-12-09 14:31:23,236 [INFO] Terjadwal: Wednesday 07:30-09:15 | Manajemen Proyek TI (124210372)
+2026-12-09 14:31:23,236 [INFO] Terjadwal: Wednesday 10:30-12:30 | Praktikum Manajemen Proyek TI (124210411)
+2026-12-09 14:31:23,237 [INFO] Terjadwal: Wednesday 15:00-17:30 | Desain Pengalaman Pengguna (124210393)
+2026-12-09 14:31:23,237 [INFO] Terjadwal: Thursday  07:30-09:15 | Manajemen Hubungan Pelanggan (124210362)
+2026-12-09 14:31:23,237 [INFO] Terjadwal: Thursday  10:00-12:30 | Audit TI (124210403)
+2026-12-09 14:31:23,237 [INFO] Terjadwal: Thursday  12:30-14:15 | Etika Profesi TI (124210352)
+2026-12-09 14:31:23,237 [INFO] Terjadwal: Friday    13:00-14:45 | Pemrograman Aplikasi Mobile (124210342)
+2026-12-09 14:31:23,237 [INFO] Terjadwal: Friday    15:30-17:15 | Uji Kualitas Perangkat Lunak (124210382)
+2026-12-09 14:32:45,692 [INFO] Terjadwal: Tuesday   10:30-12:30 | Praktikum Pemrograman Aplikasi Mobile (124210421)
+2026-12-09 14:32:45,692 [INFO] Terjadwal: Tuesday   12:30-15:00 | Internet Untuk Segala (IoT) (124210643)
+2026-12-09 14:32:45,692 [INFO] Terjadwal: Tuesday   15:00-17:30 | Analisis Perilaku Konsumen (124210603)
+2026-12-09 14:32:45,693 [INFO] Terjadwal: Wednesday 07:30-09:15 | Manajemen Proyek TI (124210372)
+2026-12-09 14:32:45,693 [INFO] Terjadwal: Wednesday 10:30-12:30 | Praktikum Manajemen Proyek TI (124210411)
+2026-12-09 14:32:45,694 [INFO] Terjadwal: Wednesday 15:00-17:30 | Desain Pengalaman Pengguna (124210393)
+2026-12-09 14:32:45,694 [INFO] Terjadwal: Thursday  07:30-09:15 | Manajemen Hubungan Pelanggan (124210362)
+2026-12-09 14:32:45,694 [INFO] Terjadwal: Thursday  10:00-12:30 | Audit TI (124210403)
+2026-12-09 14:32:45,694 [INFO] Terjadwal: Thursday  12:30-14:15 | Etika Profesi TI (124210352)
+2026-12-09 14:32:45,695 [INFO] Terjadwal: Friday    13:00-14:45 | Pemrograman Aplikasi Mobile (124210342)
+2026-12-09 14:32:45,695 [INFO] Terjadwal: Friday    15:30-17:15 | Uji Kualitas Perangkat Lunak (124210382)
+2026-12-09 14:32:45,695 [INFO] Scheduler aktif dengan 11 jadwal mata kuliah. Tekan Ctrl+C untuk berhenti.
+2026-12-09 14:45:23,577 [INFO] Terjadwal: Tuesday   10:30-12:30 | Praktikum Pemrograman Aplikasi Mobile (124210421)
+2026-12-09 14:45:23,577 [INFO] Terjadwal: Tuesday   12:30-15:00 | Internet Untuk Segala (IoT) (124210643)
+2026-12-09 14:45:23,578 [INFO] Terjadwal: Tuesday   15:00-17:30 | Analisis Perilaku Konsumen (124210603)
+2026-12-09 14:45:23,578 [INFO] Terjadwal: Wednesday 07:30-09:15 | Manajemen Proyek TI (124210372)
+2026-12-09 14:45:23,578 [INFO] Terjadwal: Wednesday 10:30-12:30 | Praktikum Manajemen Proyek TI (124210411)
+2026-12-09 14:45:23,578 [INFO] Terjadwal: Wednesday 15:00-17:30 | Desain Pengalaman Pengguna (124210393)
+2026-12-09 14:45:23,579 [INFO] Terjadwal: Thursday  07:30-09:15 | Manajemen Hubungan Pelanggan (124210362)
+2026-12-09 14:45:23,579 [INFO] Terjadwal: Thursday  10:00-12:30 | Audit TI (124210403)
+2026-12-09 14:45:23,579 [INFO] Terjadwal: Thursday  12:30-14:15 | Etika Profesi TI (124210352)
+2026-12-09 14:45:23,579 [INFO] Terjadwal: Friday    13:00-14:45 | Pemrograman Aplikasi Mobile (124210342)
+2026-12-09 14:45:23,579 [INFO] Terjadwal: Friday    15:30-17:15 | Uji Kualitas Perangkat Lunak (124210382)
+2026-12-09 14:45:23,581 [INFO] Scheduler aktif dengan 11 jadwal mata kuliah. Tekan Ctrl+C untuk berhenti.
+2026-12-09 15:00:03,573 [INFO] Jadwal dimulai: Desain Pengalaman Pengguna (124210393) - batas 17:30
+2026-12-09 15:00:10,052 [INFO] Sesi login masih aktif.
+2026-12-09 15:00:10,063 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:00:11,335 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:00:12,203 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:11:22,651 [INFO] Terjadwal: Tuesday   10:30-12:30 | Praktikum Pemrograman Aplikasi Mobile (124210421)
+2026-12-09 15:11:22,651 [INFO] Terjadwal: Tuesday   12:30-15:00 | Internet Untuk Segala (IoT) (124210643)
+2026-12-09 15:11:22,651 [INFO] Terjadwal: Tuesday   15:00-17:30 | Analisis Perilaku Konsumen (124210603)
+2026-12-09 15:11:22,651 [INFO] Terjadwal: Wednesday 07:30-09:15 | Manajemen Proyek TI (124210372)
+2026-12-09 15:11:22,652 [INFO] Terjadwal: Wednesday 10:30-12:30 | Praktikum Manajemen Proyek TI (124210411)
+2026-12-09 15:11:22,652 [INFO] Terjadwal: Wednesday 15:00-17:30 | Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:11:22,652 [INFO] Terjadwal: Thursday  07:30-09:15 | Manajemen Hubungan Pelanggan (124210362)
+2026-12-09 15:11:22,652 [INFO] Terjadwal: Thursday  10:00-12:30 | Audit TI (124210403)
+2026-12-09 15:11:22,652 [INFO] Terjadwal: Thursday  12:30-14:15 | Etika Profesi TI (124210352)
+2026-12-09 15:11:22,652 [INFO] Terjadwal: Friday    13:00-14:45 | Pemrograman Aplikasi Mobile (124210342)
+2026-12-09 15:11:22,652 [INFO] Terjadwal: Friday    15:30-17:15 | Uji Kualitas Perangkat Lunak (124210382)
+2026-12-09 15:11:22,652 [INFO] Scheduler aktif dengan 11 jadwal mata kuliah. Tekan Ctrl+C untuk berhenti.
+2026-12-09 15:15:20,191 [INFO] Terjadwal: Tuesday   10:30-12:30 | Praktikum Pemrograman Aplikasi Mobile (124210421)
+2026-12-09 15:15:20,225 [INFO] Terjadwal: Tuesday   12:30-15:00 | Internet Untuk Segala (IoT) (124210643)
+2026-12-09 15:15:20,269 [INFO] Terjadwal: Tuesday   15:00-17:30 | Analisis Perilaku Konsumen (124210603)
+2026-12-09 15:15:20,309 [INFO] Terjadwal: Wednesday 07:30-09:15 | Manajemen Proyek TI (124210372)
+2026-12-09 15:15:20,324 [INFO] Terjadwal: Wednesday 10:30-12:30 | Praktikum Manajemen Proyek TI (124210411)
+2026-12-09 15:15:20,337 [INFO] Terjadwal: Wednesday 15:00-17:30 | Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:15:20,353 [INFO] Terjadwal: Thursday  07:30-09:15 | Manajemen Hubungan Pelanggan (124210362)
+2026-12-09 15:15:20,371 [INFO] Terjadwal: Thursday  10:00-12:30 | Audit TI (124210403)
+2026-12-09 15:15:20,386 [INFO] Terjadwal: Thursday  12:30-14:15 | Etika Profesi TI (124210352)
+2026-12-09 15:15:20,392 [INFO] Terjadwal: Friday    13:00-14:45 | Pemrograman Aplikasi Mobile (124210342)
+2026-12-09 15:15:20,398 [INFO] Terjadwal: Friday    15:30-17:15 | Uji Kualitas Perangkat Lunak (124210382)
+2026-12-09 15:15:20,402 [INFO] Scheduler aktif dengan 11 jadwal mata kuliah. Tekan Ctrl+C untuk berhenti.
+2026-12-09 15:16:35,276 [INFO] Terjadwal: Tuesday   10:30-12:30 | Praktikum Pemrograman Aplikasi Mobile (124210421)
+2026-12-09 15:16:35,276 [INFO] Terjadwal: Tuesday   12:30-15:00 | Internet Untuk Segala (IoT) (124210643)
+2026-12-09 15:16:35,277 [INFO] Terjadwal: Tuesday   15:00-17:30 | Analisis Perilaku Konsumen (124210603)
+2026-12-09 15:16:35,277 [INFO] Terjadwal: Wednesday 07:30-09:15 | Manajemen Proyek TI (124210372)
+2026-12-09 15:16:35,278 [INFO] Terjadwal: Wednesday 10:30-12:30 | Praktikum Manajemen Proyek TI (124210411)
+2026-12-09 15:16:35,278 [INFO] Terjadwal: Wednesday 15:00-17:30 | Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:16:35,278 [INFO] Terjadwal: Thursday  07:30-09:15 | Manajemen Hubungan Pelanggan (124210362)
+2026-12-09 15:16:35,279 [INFO] Terjadwal: Thursday  10:00-12:30 | Audit TI (124210403)
+2026-12-09 15:16:35,279 [INFO] Terjadwal: Thursday  12:30-14:15 | Etika Profesi TI (124210352)
+2026-12-09 15:16:35,280 [INFO] Terjadwal: Friday    13:00-14:45 | Pemrograman Aplikasi Mobile (124210342)
+2026-12-09 15:16:35,280 [INFO] Terjadwal: Friday    15:30-17:15 | Uji Kualitas Perangkat Lunak (124210382)
+2026-12-09 15:16:35,280 [INFO] Scheduler aktif dengan 11 jadwal mata kuliah. Tekan Ctrl+C untuk berhenti.
+2026-12-09 15:16:35,281 [INFO] Kelas sedang berlangsung saat startup: Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:16:35,283 [INFO] Jadwal dimulai: Desain Pengalaman Pengguna (124210393) - batas 17:30
+2026-12-09 15:16:39,069 [INFO] Sesi login masih aktif.
+2026-12-09 15:16:39,095 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:16:40,949 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:16:41,623 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:16:55,139 [INFO] Terjadwal: Tuesday   10:30-12:30 | Praktikum Pemrograman Aplikasi Mobile (124210421)
+2026-12-09 15:16:55,140 [INFO] Terjadwal: Tuesday   12:30-15:00 | Internet Untuk Segala (IoT) (124210643)
+2026-12-09 15:16:55,140 [INFO] Terjadwal: Tuesday   15:00-17:30 | Analisis Perilaku Konsumen (124210603)
+2026-12-09 15:16:55,140 [INFO] Terjadwal: Wednesday 07:30-09:15 | Manajemen Proyek TI (124210372)
+2026-12-09 15:16:55,141 [INFO] Terjadwal: Wednesday 10:30-12:30 | Praktikum Manajemen Proyek TI (124210411)
+2026-12-09 15:16:55,141 [INFO] Terjadwal: Wednesday 15:00-17:30 | Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:16:55,142 [INFO] Terjadwal: Thursday  07:30-09:15 | Manajemen Hubungan Pelanggan (124210362)
+2026-12-09 15:16:55,142 [INFO] Terjadwal: Thursday  10:00-12:30 | Audit TI (124210403)
+2026-12-09 15:16:55,143 [INFO] Terjadwal: Thursday  12:30-14:15 | Etika Profesi TI (124210352)
+2026-12-09 15:16:55,143 [INFO] Terjadwal: Friday    13:00-14:45 | Pemrograman Aplikasi Mobile (124210342)
+2026-12-09 15:16:55,143 [INFO] Terjadwal: Friday    15:30-17:15 | Uji Kualitas Perangkat Lunak (124210382)
+2026-12-09 15:16:55,145 [INFO] Scheduler aktif dengan 11 jadwal mata kuliah. Tekan Ctrl+C untuk berhenti.
+2026-12-09 15:16:55,145 [INFO] Kelas sedang berlangsung saat startup: Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:16:55,147 [INFO] Jadwal dimulai: Desain Pengalaman Pengguna (124210393) - batas 17:30
+2026-12-09 15:16:58,434 [INFO] Sesi login masih aktif.
+2026-12-09 15:16:58,456 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:17:00,205 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:17:00,972 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:17:27,353 [INFO] Terjadwal: Tuesday   10:30-12:30 | Praktikum Pemrograman Aplikasi Mobile (124210421)
+2026-12-09 15:17:27,354 [INFO] Terjadwal: Tuesday   12:30-15:00 | Internet Untuk Segala (IoT) (124210643)
+2026-12-09 15:17:27,354 [INFO] Terjadwal: Tuesday   15:00-17:30 | Analisis Perilaku Konsumen (124210603)
+2026-12-09 15:17:27,354 [INFO] Terjadwal: Wednesday 07:30-09:15 | Manajemen Proyek TI (124210372)
+2026-12-09 15:17:27,355 [INFO] Terjadwal: Wednesday 10:30-12:30 | Praktikum Manajemen Proyek TI (124210411)
+2026-12-09 15:17:27,355 [INFO] Terjadwal: Wednesday 15:00-17:30 | Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:17:27,355 [INFO] Terjadwal: Thursday  07:30-09:15 | Manajemen Hubungan Pelanggan (124210362)
+2026-12-09 15:17:27,355 [INFO] Terjadwal: Thursday  10:00-12:30 | Audit TI (124210403)
+2026-12-09 15:17:27,356 [INFO] Terjadwal: Thursday  12:30-14:15 | Etika Profesi TI (124210352)
+2026-12-09 15:17:27,356 [INFO] Terjadwal: Friday    13:00-14:45 | Pemrograman Aplikasi Mobile (124210342)
+2026-12-09 15:17:27,356 [INFO] Terjadwal: Friday    15:30-17:15 | Uji Kualitas Perangkat Lunak (124210382)
+2026-12-09 15:17:27,357 [INFO] Scheduler aktif dengan 11 jadwal mata kuliah. Tekan Ctrl+C untuk berhenti.
+2026-12-09 15:17:27,357 [INFO] Kelas sedang berlangsung saat startup: Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:17:27,358 [INFO] Jadwal dimulai: Desain Pengalaman Pengguna (124210393) - batas 17:30
+2026-12-09 15:17:30,865 [INFO] Sesi login masih aktif.
+2026-12-09 15:17:30,882 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:17:32,902 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:17:34,086 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:18:38,903 [INFO] Sesi login masih aktif.
+2026-12-09 15:18:38,919 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:18:40,733 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:18:41,763 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:19:45,249 [INFO] Sesi login masih aktif.
+2026-12-09 15:19:45,267 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:19:46,757 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:19:47,690 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:20:52,040 [INFO] Sesi login masih aktif.
+2026-12-09 15:20:52,056 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:20:53,693 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:20:54,356 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:21:58,666 [INFO] Sesi login masih aktif.
+2026-12-09 15:21:58,686 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:22:00,364 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:22:01,450 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:23:06,026 [INFO] Sesi login masih aktif.
+2026-12-09 15:23:06,044 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:23:07,439 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:23:08,128 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:24:11,485 [INFO] Sesi login masih aktif.
+2026-12-09 15:24:11,497 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:24:12,919 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:24:13,716 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:25:17,105 [INFO] Sesi login masih aktif.
+2026-12-09 15:25:17,129 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:25:18,813 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:25:19,506 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:26:38,827 [INFO] Sesi login masih aktif.
+2026-12-09 15:26:38,844 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:26:40,434 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:26:41,094 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:27:44,492 [INFO] Sesi login masih aktif.
+2026-12-09 15:27:44,510 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:27:46,124 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:27:46,880 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:28:49,971 [INFO] Sesi login masih aktif.
+2026-12-09 15:28:49,987 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:28:54,850 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:28:55,555 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:29:59,562 [INFO] Sesi login masih aktif.
+2026-12-09 15:29:59,588 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:30:02,423 [INFO] Screenshot disimpan: 124210393_success_20261209_153002.png
+2026-12-09 15:30:02,423 [INFO] [124210393] Presensi berhasil dikirim.
+2026-12-09 15:30:03,333 [INFO] Selesai presensi untuk Desain Pengalaman Pengguna (124210393).
+2026-12-09 15:30:37,814 [INFO] Terjadwal: Tuesday   10:30-12:30 | Praktikum Pemrograman Aplikasi Mobile (124210421)
+2026-12-09 15:30:37,814 [INFO] Terjadwal: Tuesday   12:30-15:00 | Internet Untuk Segala (IoT) (124210643)
+2026-12-09 15:30:37,814 [INFO] Terjadwal: Tuesday   15:00-17:30 | Analisis Perilaku Konsumen (124210603)
+2026-12-09 15:30:37,814 [INFO] Terjadwal: Wednesday 07:30-09:15 | Manajemen Proyek TI (124210372)
+2026-12-09 15:30:37,815 [INFO] Terjadwal: Wednesday 10:30-12:30 | Praktikum Manajemen Proyek TI (124210411)
+2026-12-09 15:30:37,815 [INFO] Terjadwal: Wednesday 15:00-17:30 | Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:30:37,815 [INFO] Terjadwal: Thursday  07:30-09:15 | Manajemen Hubungan Pelanggan (124210362)
+2026-12-09 15:30:37,816 [INFO] Terjadwal: Thursday  10:00-12:30 | Audit TI (124210403)
+2026-12-09 15:30:37,817 [INFO] Terjadwal: Thursday  12:30-14:15 | Etika Profesi TI (124210352)
+2026-12-09 15:30:37,818 [INFO] Terjadwal: Friday    13:00-14:45 | Pemrograman Aplikasi Mobile (124210342)
+2026-12-09 15:30:37,818 [INFO] Terjadwal: Friday    15:30-17:15 | Uji Kualitas Perangkat Lunak (124210382)
+2026-12-09 15:30:37,818 [INFO] Scheduler aktif dengan 11 jadwal mata kuliah. Tekan Ctrl+C untuk berhenti.
+2026-12-09 15:30:37,819 [INFO] Kelas sedang berlangsung saat startup: Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:30:37,820 [INFO] Jadwal dimulai: Desain Pengalaman Pengguna (124210393) - batas 17:30
+2026-12-09 15:30:41,137 [INFO] Sesi login masih aktif.
+2026-12-09 15:30:41,156 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:30:42,986 [INFO] [124210393] Tombol submit presensi belum tersedia.
+2026-12-09 15:30:43,901 [INFO] Presensi 124210393 belum tersedia, coba lagi 1 menit lagi...
+2026-12-09 15:33:57,690 [INFO] Terjadwal: Tuesday   10:30-12:30 | Praktikum Pemrograman Aplikasi Mobile (124210421)
+2026-12-09 15:33:57,696 [INFO] Terjadwal: Tuesday   12:30-15:00 | Internet Untuk Segala (IoT) (124210643)
+2026-12-09 15:33:57,696 [INFO] Terjadwal: Tuesday   15:00-17:30 | Analisis Perilaku Konsumen (124210603)
+2026-12-09 15:33:57,697 [INFO] Terjadwal: Wednesday 07:30-09:15 | Manajemen Proyek TI (124210372)
+2026-12-09 15:33:57,698 [INFO] Terjadwal: Wednesday 10:30-12:30 | Praktikum Manajemen Proyek TI (124210411)
+2026-12-09 15:33:57,698 [INFO] Terjadwal: Wednesday 15:00-17:30 | Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:33:57,699 [INFO] Terjadwal: Thursday  07:30-09:15 | Manajemen Hubungan Pelanggan (124210362)
+2026-12-09 15:33:57,699 [INFO] Terjadwal: Thursday  10:00-12:30 | Audit TI (124210403)
+2026-12-09 15:33:57,700 [INFO] Terjadwal: Thursday  12:30-14:15 | Etika Profesi TI (124210352)
+2026-12-09 15:33:57,700 [INFO] Terjadwal: Friday    13:00-14:45 | Pemrograman Aplikasi Mobile (124210342)
+2026-12-09 15:33:57,701 [INFO] Terjadwal: Friday    15:30-17:15 | Uji Kualitas Perangkat Lunak (124210382)
+2026-12-09 15:33:57,701 [INFO] Scheduler aktif dengan 11 jadwal mata kuliah. Tekan Ctrl+C untuk berhenti.
+2026-12-09 15:33:57,703 [INFO] Kelas sedang berlangsung saat startup: Desain Pengalaman Pengguna (124210393)
+2026-12-09 15:33:57,705 [INFO] Jadwal dimulai: Desain Pengalaman Pengguna (124210393) - batas 17:30
+2026-12-09 15:34:02,574 [INFO] Sesi login masih aktif.
+2026-12-09 15:34:02,598 [INFO] Mencari course Desain Pengalaman Pengguna (SI-A)...
+2026-12-09 15:34:04,500 [INFO] [124210393] Presensi hari ini sudah tercatat di SPADA, tidak perlu mengulang.
+2026-12-09 15:34:05,344 [INFO] Selesai presensi untuk Desain Pengalaman Pengguna (124210393).

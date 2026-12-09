@@ -1,0 +1,115 @@
+{
+  "timezone": "Asia/Jakarta",
+  "schedules": [
+    {
+      "kode": "124210421",
+      "kelas": "SI-B",
+      "matkul": "Praktikum Pemrograman Aplikasi Mobile",
+      "hari": "Tuesday",
+      "jam_mulai": "10:30",
+      "jam_selesai": "12:30",
+      "url_presensi": "",
+      "enabled": true
+    },
+    {
+      "kode": "124210643",
+      "kelas": "SI-A",
+      "matkul": "Internet Untuk Segala (IoT)",
+      "hari": "Tuesday",
+      "jam_mulai": "12:30",
+      "jam_selesai": "15:00",
+      "url_presensi": "",
+      "enabled": true
+    },
+    {
+      "kode": "124210603",
+      "kelas": "SI-B",
+      "matkul": "Analisis Perilaku Konsumen",
+      "hari": "Tuesday",
+      "jam_mulai": "15:00",
+      "jam_selesai": "17:30",
+      "url_presensi": "",
+      "enabled": true
+    },
+    {
+      "kode": "124210372",
+      "kelas": "SI-C",
+      "matkul": "Manajemen Proyek TI",
+      "hari": "Wednesday",
+      "jam_mulai": "07:30",
+      "jam_selesai": "09:15",
+      "url_presensi": "",
+      "enabled": true
+    },
+    {
+      "kode": "124210411",
+      "kelas": "SI-E",
+      "matkul": "Praktikum Manajemen Proyek TI",
+      "hari": "Wednesday",
+      "jam_mulai": "10:30",
+      "jam_selesai": "12:30",
+      "url_presensi": "",
+      "enabled": true
+    },
+    {
+      "kode": "124210393",
+      "kelas": "SI-A",
+      "matkul": "Desain Pengalaman Pengguna",
+      "hari": "Wednesday",
+      "jam_mulai": "15:00",
+      "jam_selesai": "17:30",
+      "url_presensi": "",
+      "enabled": true
+    },
+    {
+      "kode": "124210362",
+      "kelas": "SI-B",
+      "matkul": "Manajemen Hubungan Pelanggan",
+      "hari": "Thursday",
+      "jam_mulai": "07:30",
+      "jam_selesai": "09:15",
+      "url_presensi": "",
+      "enabled": true
+    },
+    {
+      "kode": "124210403",
+      "kelas": "SI-C",
+      "matkul": "Audit TI",
+      "hari": "Thursday",
+      "jam_mulai": "10:00",
+      "jam_selesai": "12:30",
+      "url_presensi": "",
+      "enabled": true
+    },
+    {
+      "kode": "124210352",
+      "kelas": "SI-E",
+      "matkul": "Etika Profesi TI",
+      "hari": "Thursday",
+      "jam_mulai": "12:30",
+      "jam_selesai": "14:15",
+      "url_presensi": "",
+      "enabled": true
+    },
+    {
+      "kode": "124210342",
+      "kelas": "SI-C",
+      "matkul": "Pemrograman Aplikasi Mobile",
+      "hari": "Friday",
+      "jam_mulai": "13:00",
+      "jam_selesai": "14:45",
+      "url_presensi": "",
+      "enabled": true
+    },
+    {
+      "kode": "124210382",
+      "kelas": "SI-A",
+      "matkul": "Uji Kualitas Perangkat Lunak",
+      "hari": "Friday",
+      "jam_mulai": "15:30",
+      "jam_selesai": "17:15",
+      "url_presensi": "",
+      "enabled": true
+    }
+  ]
+}
